@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Code Reviewer</title>
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" />
+    <!-- Tailwind CSS (built via Vite) -->
+    <link rel="stylesheet" href="/src/index.css" />
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    <!-- Animations -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+  </head>
+  <body class="bg-gray-900 text-white font-roboto">
+    <div id="root"></div>
+
+    <!-- Crazy neon gradient background -->
+    <div class="fixed inset-0 -z-10 bg-gradient-to-r from-pink-500 via-purple-500 to-indigo-500 animate-gradient-x opacity-30"></div>
+
+    <style>
+      /* Animate gradient background */
+      @keyframes gradient-x {
+        0%, 100% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+      }
+      .animate-gradient-x {
+        background-size: 200% 200%;
+        animation: gradient-x 15s ease infinite;
+      }
+    </style>
+
+    <!-- Vite script -->
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+services:
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: ai_code_reviewer_backend
+    env_file:
+      - ./backend/.env.example
+    ports:
+      - "8000:8000"
+    networks:
+      - ai_code_net
+    volumes:
+      - backend_data:/app
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: ai_code_reviewer_frontend
+    ports:
+      - "3000:80"
+    networks:
+      - ai_code_net
+    depends_on:
+      - backend
+
+networks:
+  ai_code_net:
+    driver: bridge
+
+volumes:
+  backend_data:
