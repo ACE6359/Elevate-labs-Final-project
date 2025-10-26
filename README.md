@@ -1,10 +1,3 @@
-Sure, Shiva. Since you have two projects—**Voice Assistant (ELI)** and **AI Code Reviewer v3**—I’ll create a structured and professional `README.md` template for each, highlighting purpose, features, setup, and usage.
-
----
-
-### **1. Voice Assistant (ELI) – README.md**
-
-````markdown
 # ELI – Voice Assistant
 
 ELI is an advanced AI-powered voice assistant designed to assist users with various tasks, from opening applications to fetching information online. The project leverages modern NLP and speech recognition techniques for seamless human-computer interaction.
@@ -70,8 +63,6 @@ python main.py
 This project is licensed under the MIT License.
 
 ````
-
----
 
 ### **2. AI Code Reviewer v3 – README.md**
 
