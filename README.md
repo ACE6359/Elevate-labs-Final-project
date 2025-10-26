@@ -129,6 +129,61 @@ This project is licensed under the MIT License.
 ```
 
 ---
+```
+Got it, Shiva. Here's a polished `README.md` specifically for **AI Code Reviewer v3** with a professional, detailed structure:
 
-Do you want me to do that?
+````markdown
+# AI Code Reviewer v3
+
+AI Code Reviewer v3 is an intelligent web-based platform that analyzes code submissions, provides constructive feedback, and suggests improvements. It is designed to help developers improve code quality, follow best practices, and optimize performance.
+
+## Features
+- **Automatic Code Analysis**: Analyzes code for errors, inefficiencies, and style issues.
+- **Multi-Language Support**: Supports Python, JavaScript, and more.
+- **Optimization Suggestions**: Provides recommendations for performance and readability improvements.
+- **Interactive Web Interface**: Upload or paste code and receive instant AI-driven feedback.
+- **Dockerized Deployment**: Easy setup and consistent development environment.
+
+## Tech Stack
+- **Backend**: Python, FastAPI
+- **Frontend**: React.js
+- **Containerization**: Docker, Docker Compose
+- **AI Engine**: OpenAI API for code analysis and suggestions
+
+## Installation
+
+1. **Clone the repository**
+```bash
+git clone https://github.com/ACE6359/AI-Code-Reviewer-v3.git
+cd AI-Code-Reviewer-v3
+````
+
+2. **Run with Docker Compose**
+
+```bash
+docker compose up --build
+```
+
+3. **Access the application**
+   Open your browser and navigate to `http://localhost:3000`.
+
+## Usage
+
+1. Open the web interface.
+2. Upload a code file or paste code into the editor.
+3. Click **Analyze** to get AI-driven suggestions.
+4. Review the recommendations and implement improvements.
+
+## Future Enhancements
+
+* Support for additional programming languages.
+* Integration with GitHub/GitLab for automated pull request reviews.
+* Context-aware feedback for larger codebases.
+* Real-time collaboration features.
+
+## License
+
+This project is licensed under the MIT License.
+
+```
 ```
